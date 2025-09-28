@@ -2,16 +2,14 @@
 
 Extrair informações e salvar em um banco SQLite3.
 
-## Passo a passo
-
-1. **Clone este repositório**
+1. **Clonar este repositório**
 
 ```bash
 git clone <seu-repo>
 cd <seu-repo>
 ```
 
-2. **Crie um ambiente virtual e ative**
+2. **Criar um ambiente virtual e ativar**
 
 ```bash
 python -m venv venv
@@ -19,22 +17,22 @@ venv\Scripts\activate  # Windows
 source venv/bin/activate # Linux/Mac
 ```
 
-3. **Instale as dependências**
+3. **Instalar bibliotecas**
 
 ```bash
 pip install requests beautifulsoup4
 ```
 
-4. **Crie o banco de dados**
+4. **Criar o banco de dados**
 
 ```bash
 python create_database.py
 ```
 
-5. **Execute a busca de produtos**
+5. **Executar a busca de produtos**
 
 ```bash
 python scraper.py
 ```
 
-Digite o termo de busca e os produtos serão salvos/atualizados no banco `products.db`.
+Digite o termo de busca e os produtos serão salvos ou atualizados no banco `products.db`.
