@@ -1,6 +1,6 @@
-# LojaMaeto Scraper
+# LojaMaeto
 
-Aplicação simples em Python para buscar produtos no site [Loja Maeto](https://www.lojamaeto.com), extrair informações e salvar em um banco SQLite3.
+Extrair informações e salvar em um banco SQLite3.
 
 ## Passo a passo
 
@@ -38,9 +38,3 @@ python scraper.py
 ```
 
 Digite o termo de busca e os produtos serão salvos/atualizados no banco `products.db`.
-
-## Observações
-
-- O arquivo `products.db` não está no repositório (veja `.gitignore`).
-- A chave primária do banco é o **SKU** (cada produto é único).
-- Caso o produto já exista, ele é **atualizado** com os novos dados.
